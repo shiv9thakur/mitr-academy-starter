@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- EDIT: page title and description shown in Google. Keep the title under 60 characters. -->
+  <title>Sunrise Rooftop Solar | Solar panels in Indore (example)</title>
+  <meta name="description" content="Example site: rooftop solar systems for homes and shops in Indore. Site survey, installation and cleaning. Ask on WhatsApp.">
+
+  <!-- EDIT: the address where this site will live, once you know it. -->
+  <link rel="canonical" href="https://example-solar.pages.dev/">
+  <meta property="og:title" content="Sunrise Rooftop Solar (example)">
+  <meta property="og:description" content="Rooftop solar for homes and shops in Indore.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#c2410c">
+
+  <!--
+    Mitr Analytics: counts visits and button clicks without cookies.
+    EDIT: replace YOUR_SITE_ID with the Site ID from https://app.mitranalytics.dev
+    (Integration Hub -> Add New App -> Website). Free for 10,000 events a month.
+  -->
+  <script src="https://mitranalytics.dev/vendor/mitr.js" data-site-id="YOUR_SITE_ID" async defer></script>
+
+  <style>
+    /* EDIT: change --brand to your colour. Everything else can stay. */
+    :root {
+      --brand: #c2410c;
+      --brand-dark: #9a3412;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --bg: #ffffff;
+      --soft: #f3f4f6;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+    img { max-width: 100%; display: block; }
+    a { color: var(--brand-dark); }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+    header.top { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.95); border-bottom: 1px solid #e5e7eb; }
+    header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
+    .brand { font-weight: 800; font-size: 1.1rem; color: var(--text); text-decoration: none; }
+    nav a { margin-left: 16px; text-decoration: none; color: var(--muted); font-size: .95rem; }
+    @media (max-width: 640px) { nav { display: none; } }
+
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; font-weight: 700; text-decoration: none; border: 2px solid var(--brand); }
+    .btn-primary { background: var(--brand); color: #fff; }
+    .btn-primary:hover { background: var(--brand-dark); border-color: var(--brand-dark); }
+    .btn-outline { background: #fff; color: var(--brand-dark); }
+    .btn-small { padding: 8px 14px; font-size: .9rem; }
+
+    .hero { padding: 56px 0 40px; background: linear-gradient(180deg, var(--soft), #fff); }
+    .hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.2; margin: 0 0 12px; }
+    .hero p.lead { font-size: 1.15rem; color: var(--muted); max-width: 640px; margin: 0 0 24px; }
+    .hero .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .facts { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 24px; color: var(--muted); font-size: .95rem; padding: 0; list-style: none; }
+    .facts li::before { content: "✓ "; color: var(--brand); font-weight: 800; }
+
+    section { padding: 48px 0; }
+    section h2 { font-size: 1.6rem; margin: 0 0 8px; }
+    section p.sub { color: var(--muted); margin: 0 0 24px; }
+
+    .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+    .card { border: 1px solid #e5e7eb; border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; background: #fff; }
+    .card img { aspect-ratio: 4 / 3; height: auto; object-fit: cover; background: var(--soft); width: 100%; }
+    .card .body { padding: 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .card h3 { margin: 0; font-size: 1.1rem; }
+    .card .price { font-weight: 700; color: var(--brand-dark); }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; flex: 1; }
+    .card .btn { align-self: flex-start; margin-top: 8px; }
+
+    .why { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .why div { background: var(--soft); border-radius: var(--radius); padding: 18px; }
+    .why h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .why p { margin: 0; color: var(--muted); font-size: .95rem; }
+
+    .contact { background: var(--soft); border-radius: var(--radius); padding: 28px; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .contact h3 { margin: 0 0 6px; }
+    .contact p { margin: 0 0 6px; color: var(--muted); }
+    .contact .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    footer { padding: 28px 0 90px; color: var(--muted); font-size: .9rem; border-top: 1px solid #e5e7eb; }
+
+    /* Floating WhatsApp button on phones */
+    .float-wa { position: fixed; right: 16px; bottom: 16px; z-index: 20; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+    @media (min-width: 900px) { .float-wa { display: none; } }
+  </style>
+</head>
+<body>
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="top">
+    <div class="wrap">
+      <!-- EDIT: your business name -->
+      <a class="brand" href="#">Sunrise Rooftop Solar</a>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#why-us">Why us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <!-- EDIT: phone number with country code, digits only after the + -->
+      <a class="btn btn-primary btn-small" href="tel:+910000000000" data-track="call_click">Call</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO: the one sentence that says what you do ============ -->
+    <section class="hero">
+      <div class="wrap">
+        <!-- EDIT: say what you sell and where, plainly -->
+        <h1>Rooftop solar for homes and shops in Indore</h1>
+        <p class="lead">We survey your roof, size the system to your electricity bill, install it, and help with the net-metering paperwork. Free site visit within Indore.</p>
+        <div class="actions">
+          <!--
+            EDIT: WhatsApp number = country code + number, digits only (91 then the 10-digit number).
+            The text after ?text= is the message that appears pre-typed. Spaces are written as %20.
+          -->
+          <a class="btn btn-primary" href="https://wa.me/?text=Hello%2C%20I%20found%20you%20on%20your%20website.%20I%20would%20like%20to%20know%20more." data-track="whatsapp_click" data-item="hero" target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="btn btn-outline" href="#products">See products</a>
+        </div>
+        <!-- EDIT: three or four short facts. Only write things that are true. -->
+        <ul class="facts">
+          <li>Free site survey</li>
+          <li>Indore and nearby towns</li>
+          <li>GST invoice</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section id="products">
+      <div class="wrap">
+        <h2>Products</h2>
+        <p class="sub">Prices below are examples. Ask on WhatsApp for a quote for your roof.</p>
+        <div class="grid">
+
+          <!--
+            ONE PRODUCT = ONE <article> BLOCK. To add a product, copy a whole block (from <article> to </article>).
+            EDIT for each product: image file name, alt text, name, price line, description,
+            and the product name inside the WhatsApp message and data-item.
+            Photos go in the images/ folder. Keep them under 300 KB (use a free image compressor).
+          -->
+          <article class="card">
+            <img src="images/rooftop-3kw.svg" alt="Solar panels on a house roof" loading="lazy" width="800" height="600">
+            <div class="body">
+              <h3>3 kW home system</h3>
+              <div class="price">From ₹1,50,000 (example)</div>
+              <p>For a typical 2 to 3 BHK home. Panels, inverter, mounting and wiring.</p>
+              <a class="btn btn-primary btn-small" href="https://wa.me/?text=Hello%2C%20I%20am%20interested%20in%20a%203%20kW%20home%20system." data-track="whatsapp_click" data-item="3 kW home system" target="_blank" rel="noopener">Ask about this</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/shop-5kw.svg" alt="Larger solar panel array on a shop roof" loading="lazy" width="800" height="600">
+            <div class="body">
+              <h3>5 kW home or shop system</h3>
+              <div class="price">From ₹2,40,000 (example)</div>
+              <p>For larger homes or small shops with higher daytime use.</p>
+              <a class="btn btn-primary btn-small" href="https://wa.me/?text=Hello%2C%20I%20am%20interested%20in%20a%205%20kW%20system." data-track="whatsapp_click" data-item="5 kW system" target="_blank" rel="noopener">Ask about this</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/cleaning.svg" alt="Person cleaning solar panels" loading="lazy" width="800" height="600">
+            <div class="body">
+              <h3>Cleaning and maintenance</h3>
+              <div class="price">From ₹1,500 a visit (example)</div>
+              <p>Panel cleaning and a health check, so the system keeps producing.</p>
+              <a class="btn btn-primary btn-small" href="https://wa.me/?text=Hello%2C%20I%20am%20interested%20in%20cleaning%20and%20maintenance." data-track="whatsapp_click" data-item="Cleaning and maintenance" target="_blank" rel="noopener">Ask about this</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY US: three true reasons ============ -->
+    <section id="why-us">
+      <div class="wrap">
+        <h2>Why customers choose us</h2>
+        <p class="sub">What you get with every installation.</p>
+        <div class="why">
+          <div><h3>Sized to your bill</h3><p>We look at a year of electricity bills before suggesting a system size.</p></div>
+          <div><h3>Paperwork help</h3><p>We help you apply for net metering with your electricity company.</p></div>
+          <div><h3>Written quote</h3><p>Every quote lists panel brand, inverter, warranty and total price.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact">
+      <div class="wrap">
+        <h2>Visit or contact us</h2>
+        <div class="contact">
+          <div>
+            <h3>Address</h3>
+            <!-- EDIT: your address and opening hours -->
+            <p>Example address, Vijay Nagar<br>Indore, Madhya Pradesh</p>
+            <p>Open Monday to Saturday, 10 am to 8 pm</p>
+            <!--
+              EDIT: replace the words after query= with your business name and city (spaces as +).
+              A link is used on purpose instead of an embedded map: embedded maps load Google cookies.
+            -->
+            <a class="btn btn-outline btn-small" href="https://www.google.com/maps/search/?api=1&query=Vijay+Nagar+Indore" data-track="directions_click" target="_blank" rel="noopener">Get directions</a>
+          </div>
+          <div>
+            <h3>Talk to us</h3>
+            <p>Phone: +91 00000 00000 (example: no real number)</p>
+            <p>Email: hello@example.com</p>
+            <div class="actions">
+              <a class="btn btn-primary btn-small" href="https://wa.me/?text=Hello%2C%20I%20found%20you%20on%20your%20website." data-track="whatsapp_click" data-item="contact" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="btn btn-outline btn-small" href="tel:+910000000000" data-track="call_click">Call</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <!-- EDIT: business name and year -->
+      <p>© 2026 Sunrise Rooftop Solar is a made-up business. This is an example site from the Mitr Academy free website course. This site counts visits with Mitr Analytics, which uses no cookies and does not identify you.</p>
+    </div>
+  </footer>
+
+  <a class="btn btn-primary float-wa" href="https://wa.me/?text=Hello%2C%20I%20found%20you%20on%20your%20website." data-track="whatsapp_click" data-item="floating" target="_blank" rel="noopener">WhatsApp</a>
+
+  <script>
+    // Counts clicks on any link with data-track="..." in Mitr Analytics.
+    // Safe if Mitr has not loaded (for example, blocked): the link still works.
+    document.addEventListener("click", function (e) {
+      var link = e.target.closest("[data-track]");
+      if (!link) return;
+      try {
+        if (window.Mitr && typeof window.Mitr.track === "function") {
+          window.Mitr.track(link.getAttribute("data-track"), { item: link.getAttribute("data-item") || "" });
+        }
+      } catch (err) { /* never block the click */ }
+    });
+  </script>
+</body>
+</html>
